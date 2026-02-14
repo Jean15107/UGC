@@ -1,0 +1,8 @@
+{
+  "name": "UGC Mini-玩法 Gen",
+  "description": "An AI-powered mini-玩法 generator for live voice room hosts, featuring a DNA-based remixing engine and real-time game console.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
